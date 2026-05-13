@@ -22,3 +22,8 @@ frontend/dist/
 # Local generated files
 *.zip
 *.png
+
+# Unused top-level project extras
+Project_Summary.pdf
+package.json
+package-lock.json
