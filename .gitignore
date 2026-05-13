@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Backend artifacts and large local data
+backend/artifacts/bert_fake_news/
+backend/artifacts/*_baseline.joblib
+backend/data/Fake.csv
+backend/data/True.csv
+
+# Frontend build output
+frontend/node_modules/
+frontend/dist/
+
+# Local generated files
+*.zip
+*.png
