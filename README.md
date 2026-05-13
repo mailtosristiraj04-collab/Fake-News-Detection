@@ -155,15 +155,15 @@ Extracts article text from a URL and predicts the result.
 
 ### Homepage
 
-![Homepage](./docs/screenshots/image%20copy.png)
+![Homepage](./docs/screenshots/homepage.png)
 
 ### Prediction Result
 
-![Prediction Result](./docs/screenshots/image.png)
+![Prediction Result](./docs/screenshots/prediction-result.png)
 
 ### Confidence Score
 
-![Confidence Score](./docs/screenshots/image%20copy%202.png)
+![Confidence Score](./docs/screenshots/confidence-score.png)
 
 ## Run Locally
 
