@@ -42,25 +42,25 @@ It uses `bert-base-uncased` as the main Deep Learning model and also includes `L
 
 ```text
 project/
-├── backend/
-│   ├── artifacts/
-│   ├── data/
-│   ├── model/
-│   │   └── bert_model.py
-│   ├── utils/
-│   ├── main.py
-│   ├── schemas.py
-│   ├── train.py
-│   └── requirements.txt
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   └── services/
-│   ├── package.json
-│   └── vite.config.js
-└── README.md
+|-- backend/
+|   |-- artifacts/
+|   |-- data/
+|   |-- model/
+|   |   `-- bert_model.py
+|   |-- utils/
+|   |-- main.py
+|   |-- schemas.py
+|   |-- train.py
+|   `-- requirements.txt
+|-- frontend/
+|   |-- public/
+|   |-- src/
+|   |   |-- components/
+|   |   |-- pages/
+|   |   `-- services/
+|   |-- package.json
+|   `-- vite.config.js
+`-- README.md
 ```
 
 ## Architecture
@@ -153,30 +153,17 @@ Extracts article text from a URL and predicts the result.
 
 ## Screenshots
 
-Add real screenshots from your local app or deployed version to:
-
-- `docs/screenshots/homepage.png`
-- `docs/screenshots/prediction-result.png`
-- `docs/screenshots/loading-state.png`
-- `docs/screenshots/confidence-score.png`
-
-Then update this section if needed:
-
 ### Homepage
 
-![Homepage](./docs/screenshots/homepage.png)
+![Homepage](./docs/screenshots/image%20copy.png)
 
 ### Prediction Result
 
-![Prediction Result](./docs/screenshots/prediction-result.png)
-
-### Loading State
-
-![Loading State](./docs/screenshots/loading-state.png)
+![Prediction Result](./docs/screenshots/image.png)
 
 ### Confidence Score
 
-![Confidence Score](./docs/screenshots/confidence-score.png)
+![Confidence Score](./docs/screenshots/image%20copy%202.png)
 
 ## Run Locally
 
